@@ -1,6 +1,6 @@
 # Break Timer ⏰
 
-A modern, minimal desktop timer app for Windows 11 that reminds you to take breaks, drink water, or focus with Pomodoro sessions.  
+A modern, minimal desktop timer app for Windows that reminds you to take breaks, drink water, or focus with Pomodoro sessions.  
 Built with **Python** and **Tkinter + ttkbootstrap**.
 
 ![screenshot](assets/break-timer.png)
